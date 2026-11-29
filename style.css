@@ -540,3 +540,16 @@ footer {
         text-align: center;
     }
 }
+
+/* Claude Academy credentials */
+.credential-intro { color: #374151; margin: -0.5rem 0 1.5rem; }
+.credential-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.credential-card { display: flex; flex-direction: column; padding: 1rem; }
+.credential-card img { display: block; width: 100%; height: auto; border-radius: 0.5rem; margin-bottom: 1rem; }
+.credential-card img[hidden] { display: none; }
+.credential-card .education-degree { line-height: 1.4; }
+.credential-card .education-school { font-size: 0.875rem; margin-bottom: 0.75rem; }
+.credential-link { color: #1d4ed8; font-weight: 600; font-size: 0.875rem; margin-top: auto; align-self: flex-start; text-underline-offset: 3px; }
+.credential-link:focus-visible { outline: 2px solid #2563eb; outline-offset: 4px; }
+@media (max-width: 850px) { .credential-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .credential-grid { grid-template-columns: minmax(0, 1fr); } }
